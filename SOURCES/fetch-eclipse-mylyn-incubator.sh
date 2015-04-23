@@ -2,7 +2,7 @@
 
 set -e
 
-RELEASE_TAG="f327e85766e4919d6a822dd516a7b9cb77e88b4a"
+RELEASE_TAG="e963896478edf4fb7b4474895b15c6359aaa9a17"
 FETCHED_SOURCES_NAME="eclipse-mylyn-${RELEASE_TAG}-incubator-fetched-src"
 
 #clean up old runs
@@ -32,5 +32,5 @@ cd ..
 
 #package and clean up
 mv $RELEASE_TAG $FETCHED_SOURCES_NAME
-tar -cjf $FETCHED_SOURCES_NAME.tar.bz2 $FETCHED_SOURCES_NAME
+tar -caf $FETCHED_SOURCES_NAME.tar.xz $FETCHED_SOURCES_NAME
 rm -rf $FETCHED_SOURCES_NAME

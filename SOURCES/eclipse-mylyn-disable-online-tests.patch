@@ -1,34 +1,6 @@
---- org.eclipse.mylyn.docs/org.eclipse.mylyn.docs.epub.tests/pom.xml.bak	2012-07-02 09:22:28.000000000 +0200
-+++ org.eclipse.mylyn.docs/org.eclipse.mylyn.docs.epub.tests/pom.xml	2012-07-05 12:59:13.696588682 +0200
-@@ -30,25 +30,6 @@
- 	<build>
- 		<plugins>		
- 			<plugin>
--				<groupId>org.apache.maven.plugins</groupId>
--				<artifactId>maven-antrun-plugin</artifactId>
--				<version>1.6</version>
--				<executions>
--					<execution>
--					  <id>epubcheck</id>
--						<phase>generate-sources</phase>
--						<configuration>
--							<tasks>
--                <ant antfile="epubcheck.xml" inheritAll="true"/>
--							</tasks>
--						</configuration>
--						<goals>
--							<goal>run</goal>
--						</goals>
--					</execution>
--				</executions>
--			</plugin>
--			<plugin>
- 				<groupId>org.eclipse.tycho</groupId>
- 				<artifactId>tycho-surefire-plugin</artifactId>
- 				<version>${tycho-version}</version>
---- org.eclipse.mylyn.docs/org.eclipse.mylyn.wikitext.sdk-feature/feature.xml.sav	2014-03-28 12:13:02.000000000 +0200
-+++ org.eclipse.mylyn.docs/org.eclipse.mylyn.wikitext.sdk-feature/feature.xml	2014-03-31 13:42:16.364084906 +0300
-@@ -47,13 +47,6 @@
+--- org.eclipse.mylyn.docs/org.eclipse.mylyn.wikitext.sdk-feature/feature.xml.sav	2014-10-02 14:56:02.949731472 +0100
++++ org.eclipse.mylyn.docs/org.eclipse.mylyn.wikitext.sdk-feature/feature.xml	2014-10-02 14:57:18.248690683 +0100
+@@ -49,13 +49,6 @@
           unpack="false"/>
  
     <plugin
@@ -42,7 +14,7 @@
           id="org.eclipse.mylyn.wikitext.confluence.core.source"
           download-size="0"
           install-size="0"
-@@ -101,13 +94,7 @@
+@@ -103,12 +96,6 @@
           install-size="0"
           version="0.0.0"
           unpack="false"/>
@@ -52,12 +24,10 @@
 -         install-size="0"
 -         version="0.0.0"
 -         unpack="false"/>
--         
-+ 
+          
     <plugin
-          id="org.eclipse.mylyn.wikitext.mediawiki.core.source"
-          download-size="0"
-@@ -127,27 +114,6 @@
+          id="org.eclipse.mylyn.wikitext.markdown.core.source"
+@@ -143,27 +130,6 @@
           download-size="0"
           install-size="0"
           version="0.0.0"

@@ -2,7 +2,7 @@
 
 set -e
 
-RELEASE_TAG="R_3_12_0"
+RELEASE_TAG="R_3_14_2"
 FETCHED_SOURCES_NAME="eclipse-mylyn-${RELEASE_TAG}-fetched-src"
 
 #clean up old runs
@@ -27,5 +27,5 @@ cd ..
 
 #package and clean up
 mv $RELEASE_TAG $FETCHED_SOURCES_NAME
-tar -cjf $FETCHED_SOURCES_NAME.tar.bz2 $FETCHED_SOURCES_NAME
+tar -caf $FETCHED_SOURCES_NAME.tar.xz $FETCHED_SOURCES_NAME
 rm -rf $FETCHED_SOURCES_NAME

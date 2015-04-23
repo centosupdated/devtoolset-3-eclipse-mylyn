@@ -29,19 +29,16 @@
     <feature url="features/org.eclipse.mylyn.git_0.0.0.jar" id="org.eclipse.mylyn.git" version="0.0.0">
        <category name="Integration"/>
     </feature>
-@@ -76,10 +76,10 @@
+@@ -76,6 +76,9 @@
     <feature url="features/org.eclipse.mylyn.commons_0.0.0.jar" id="org.eclipse.mylyn.commons" version="0.0.0">
        <category name="SDK"/>
     </feature>
--   <feature url="features/org.eclipse.mylyn.commons.compatibility_0.0.0.jar" id="org.eclipse.mylyn.commons.compatibility" version="0.0.0">
-+   <feature url="features/org.eclipse.mylyn.commons.identity_0.0.0.jar" id="org.eclipse.mylyn.commons.identity" version="0.0.0">
-       <category name="SDK"/>
-    </feature>
--   <feature url="features/org.eclipse.mylyn.commons.identity_0.0.0.jar" id="org.eclipse.mylyn.commons.identity" version="0.0.0">
 +   <feature url="features/org.eclipse.mylyn.commons.activity_0.0.0.jar" id="org.eclipse.mylyn.commons.activity" version="0.0.0">
++      <category name="SDK"/>
++   </feature>
+    <feature url="features/org.eclipse.mylyn.commons.identity_0.0.0.jar" id="org.eclipse.mylyn.commons.identity" version="0.0.0">
        <category name="SDK"/>
     </feature>
-    <feature url="features/org.eclipse.mylyn.commons.notifications_0.0.0.jar" id="org.eclipse.mylyn.commons.notifications" version="0.0.0">
 @@ -109,21 +109,21 @@
     <feature url="features/org.eclipse.mylyn.htmltext_0.0.0.jar" id="org.eclipse.mylyn.htmltext" version="0.0.0">
        <category name="SDK"/>
@@ -70,14 +67,11 @@
     </feature>
 --- org.eclipse.mylyn.commons/org.eclipse.mylyn.commons-site/site.xml.sav	2014-05-09 23:03:55.000000000 +0300
 +++ org.eclipse.mylyn.commons/org.eclipse.mylyn.commons-site/site.xml	2014-05-10 01:35:50.981785288 +0300
-@@ -16,10 +16,7 @@
+@@ -16,7 +16,7 @@
     <feature url="features/org.eclipse.mylyn.commons_0.0.0.jar" id="org.eclipse.mylyn.commons" version="0.0.0">
        <category name="Features"/>
     </feature>
 -   <feature url="features/org.eclipse.mylyn.commons.activity_0.0.0.jar" id="org.eclipse.mylyn.commons.identity" version="0.0.0">
--      <category name="Integration"/>
--   </feature>
--   <feature url="features/org.eclipse.mylyn.commons.compatibility_0.0.0.jar" id="org.eclipse.mylyn.commons.compatibility" version="0.0.0">
 +   <feature url="features/org.eclipse.mylyn.commons.activity_0.0.0.jar" id="org.eclipse.mylyn.commons.activity" version="0.0.0">
        <category name="Integration"/>
     </feature>
